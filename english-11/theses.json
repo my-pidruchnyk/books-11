@@ -1,0 +1,3661 @@
+{
+ "_meta": {
+  "generator": "Claude у локальній сесії (текст сторінок)",
+  "prompt_version": 4,
+  "generated": "2026-12-25",
+  "text_sha256": "f828a7efb1cc9982f3ba19f3201e532c6d0095ef8a0be8ae65d855e112232cac"
+ },
+ "pages": {
+  "1": {
+   "kind": "cover",
+   "title": "Обкладинка",
+   "points": []
+  },
+  "2": {
+   "kind": "intro",
+   "title": "Вихідні дані",
+   "points": []
+  },
+  "3": {
+   "kind": "toc",
+   "title": "Contents. Starter, Units 1–5",
+   "points": []
+  },
+  "4": {
+   "kind": "toc",
+   "title": "Contents. Units 6–9",
+   "points": []
+  },
+  "5": {
+   "kind": "exercises",
+   "title": "Starter. English Is the Language of International Communication",
+   "points": [
+    "Тема сторінки — навіщо вивчати англійську та як це робити у школі."
+   ],
+   "terms": [
+    {
+     "term": "extra-curricular",
+     "def": "позакласний"
+    }
+   ]
+  },
+  "6": {
+   "kind": "text",
+   "title": "Starter. Dear Student",
+   "points": [
+    "Останній рік школи — час готуватися до іспитів і вибору професії.",
+    "Щоб вивчити мову, потрібна щоденна праця.",
+    "Підручник допоможе розвинути читання, слухання, говоріння й письмо."
+   ],
+   "terms": [
+    {
+     "term": "school leaver",
+     "def": "випускник школи"
+    },
+    {
+     "term": "to make up one’s mind",
+     "def": "вирішити"
+    }
+   ]
+  },
+  "7": {
+   "kind": "exercises",
+   "title": "Starter. Vocabulary: Learning Process",
+   "points": [
+    "Translate — перекладати письмово, interpret — усно."
+   ],
+   "terms": [
+    {
+     "term": "to spell",
+     "def": "вимовляти чи писати по літерах"
+    }
+   ]
+  },
+  "8": {
+   "kind": "text",
+   "title": "Starter. How People Learn Languages",
+   "points": [
+    "Користуватися мовою не задумуючись — це звичка.",
+    "Для кожної звички потрібно багато практики.",
+    "Важливі увага та бажання вчитися."
+   ],
+   "terms": [
+    {
+     "term": "habit formation",
+     "def": "формування звички"
+    },
+    {
+     "term": "to require",
+     "def": "вимагати"
+    }
+   ]
+  },
+  "9": {
+   "kind": "exercises",
+   "title": "Starter. Language Courses",
+   "points": [
+    "Щоб підібрати курс, порівнюють потреби людини з описом програми."
+   ],
+   "terms": [
+    {
+     "term": "intensive course",
+     "def": "інтенсивний курс"
+    }
+   ]
+  },
+  "10": {
+   "kind": "exercises",
+   "title": "Starter. Language Courses (закінчення)",
+   "points": [
+    "Літні курси поєднують заняття зі спортом та екскурсіями."
+   ],
+   "terms": [
+    {
+     "term": "outing",
+     "def": "екскурсія, прогулянка"
+    }
+   ]
+  },
+  "11": {
+   "kind": "exercises",
+   "title": "Starter. Why Learn English?",
+   "points": [
+    "Одні слова міжнародні: radio, lift, computer."
+   ],
+   "terms": [
+    {
+     "term": "purpose",
+     "def": "мета"
+    }
+   ]
+  },
+  "12": {
+   "kind": "text",
+   "title": "Starter. English in Numbers",
+   "points": [
+    "Англійською ведуть значну частину ділового спілкування у світі.",
+    "Нею написано багато листів та інтернет-сторінок.",
+    "Текст можна швидко переглянути, щоб знайти потрібні числа."
+   ],
+   "terms": [
+    {
+     "term": "second language",
+     "def": "друга мова, якою людина володіє"
+    },
+    {
+     "term": "widely spoken",
+     "def": "поширений (про мову)"
+    }
+   ]
+  },
+  "13": {
+   "kind": "exercises",
+   "title": "Starter. Speaking Exam: Questions and Answers",
+   "points": [
+    "На іспиті краще давати розгорнуті відповіді, а не лише Yes чи No."
+   ],
+   "terms": [
+    {
+     "term": "extended",
+     "def": "розширений"
+    }
+   ]
+  },
+  "14": {
+   "kind": "exercises",
+   "title": "Starter. Speaking: Introduce Yourself",
+   "points": [
+    "До відповіді корисно додати дві-три подробиці."
+   ],
+   "terms": [
+    {
+     "term": "briefly",
+     "def": "коротко"
+    }
+   ]
+  },
+  "15": {
+   "kind": "exercises",
+   "title": "Starter. Writing: A Letter to a Friend",
+   "points": [
+    "Лист має вітання, вступ, основну частину й завершення."
+   ],
+   "terms": [
+    {
+     "term": "stranger",
+     "def": "незнайомець"
+    }
+   ]
+  },
+  "16": {
+   "kind": "exercises",
+   "title": "Starter. Writing Checklist",
+   "points": [
+    "Готовий лист перевіряють: зміст, абзаци, кількість слів, помилки."
+   ],
+   "terms": [
+    {
+     "term": "rusty",
+     "def": "призабутий (про знання)"
+    }
+   ]
+  },
+  "17": {
+   "kind": "exercises",
+   "title": "Unit 1. Being a Student. Warm Up",
+   "points": [
+    "Тема розділу — навчання та самостійність."
+   ],
+   "terms": [
+    {
+     "term": "aisle",
+     "def": "прохід між рядами"
+    }
+   ]
+  },
+  "18": {
+   "kind": "exercises",
+   "title": "Unit 1. Reading: How to Achieve Good Results",
+   "points": [
+    "Різним учням допомагають різні способи навчання."
+   ],
+   "terms": [
+    {
+     "term": "to achieve",
+     "def": "досягати"
+    }
+   ]
+  },
+  "19": {
+   "kind": "text",
+   "title": "Unit 1. Reading: Independent Language Learning",
+   "points": [
+    "Найбільшого успіху досягають ті, хто сам відповідає за навчання.",
+    "Корисно вести впорядкований словничок із прикладами.",
+    "Мову можна вчити й поза класом."
+   ],
+   "terms": [
+    {
+     "term": "autonomous learning",
+     "def": "самостійне навчання"
+    },
+    {
+     "term": "responsibility",
+     "def": "відповідальність"
+    }
+   ]
+  },
+  "20": {
+   "kind": "text",
+   "title": "Unit 1. Reading: Independent Language Learning (закінчення)",
+   "points": [
+    "Самостійне навчання цікавіше, бо людина обирає теми сама.",
+    "Важливо вміти користуватися словником.",
+    "Можна слухати пісні та дивитися фільми мовою, яку вивчаєш."
+   ],
+   "terms": [
+    {
+     "term": "target language",
+     "def": "мова, яку вивчають"
+    },
+    {
+     "term": "resource",
+     "def": "джерело, ресурс"
+    }
+   ]
+  },
+  "21": {
+   "kind": "exercises",
+   "title": "Unit 1. Words for You: Learning",
+   "points": [
+    "Слово легше запам’ятати разом із його означенням і прикладом."
+   ],
+   "terms": [
+    {
+     "term": "to take responsibility for",
+     "def": "узяти відповідальність за"
+    },
+    {
+     "term": "goal",
+     "def": "мета"
+    },
+    {
+     "term": "access",
+     "def": "доступ"
+    }
+   ]
+  },
+  "22": {
+   "kind": "exercises",
+   "title": "Unit 1. Vocabulary: A Good Teacher and a Good Student",
+   "points": [
+    "Прикметник good поєднується з at: good at explaining."
+   ],
+   "terms": [
+    {
+     "term": "to make progress",
+     "def": "робити успіхи"
+    },
+    {
+     "term": "to pay attention",
+     "def": "звертати увагу"
+    }
+   ]
+  },
+  "23": {
+   "kind": "text",
+   "title": "Unit 1. Grammar: Conditionals I and II",
+   "points": [
+    "Перший тип описує реальну майбутню умову.",
+    "Другий тип описує уявну ситуацію зараз або в майбутньому.",
+    "Після if у першому типі ставлять теперішній час."
+   ],
+   "formulas": [
+    "If it rains, we will stay at home.",
+    "If I had time, I would help you."
+   ]
+  },
+  "24": {
+   "kind": "text",
+   "title": "Unit 1. Grammar: Tenses in Conditional I",
+   "points": [
+    "Після if можливі Present Simple, Present Continuous та Present Perfect.",
+    "Will після if зазвичай не вживають.",
+    "Unless означає «якщо не»."
+   ],
+   "formulas": [
+    "I won’t go unless you come with me."
+   ]
+  },
+  "25": {
+   "kind": "exercises",
+   "title": "Unit 1. Grammar Practice: Conditionals",
+   "points": [
+    "Замість will можна вжити can, may, might, should."
+   ],
+   "terms": [
+    {
+     "term": "to apologise",
+     "def": "перепрошувати"
+    }
+   ]
+  },
+  "26": {
+   "kind": "text",
+   "title": "Unit 1. Listening: Get Ready for Your Finals",
+   "points": [
+    "Перед іспитом варто спланувати час і робити перерви.",
+    "Допомагають спокій і позитивні думки.",
+    "Потрібно висипатися та вірити в себе."
+   ],
+   "terms": [
+    {
+     "term": "confident",
+     "def": "упевнений"
+    },
+    {
+     "term": "to concentrate",
+     "def": "зосереджуватися"
+    }
+   ]
+  },
+  "27": {
+   "kind": "exercises",
+   "title": "Unit 1. Words for You: Exams",
+   "points": [
+    "Прочитані вголос слова запам’ятовуються краще."
+   ],
+   "terms": [
+    {
+     "term": "assessment",
+     "def": "оцінювання"
+    },
+    {
+     "term": "to cheat",
+     "def": "списувати, шахраювати"
+    },
+    {
+     "term": "exhausted",
+     "def": "виснажений"
+    }
+   ]
+  },
+  "28": {
+   "kind": "exercises",
+   "title": "Unit 1. Speaking about Learning Habits",
+   "points": [
+    "Щоденне повторення дає більше, ніж навчання в останню ніч."
+   ],
+   "terms": [
+    {
+     "term": "to revise",
+     "def": "повторювати матеріал"
+    }
+   ]
+  },
+  "29": {
+   "kind": "exercises",
+   "title": "Unit 1. Speaking: After the Exam",
+   "points": [
+    "Go blank — раптом усе забути."
+   ],
+   "terms": [
+    {
+     "term": "transitional words",
+     "def": "слова-зв’язки"
+    }
+   ]
+  },
+  "30": {
+   "kind": "text",
+   "title": "Unit 1. Writing: Making Notes",
+   "points": [
+    "Нотатки мають бути короткими: слова та фрази.",
+    "Записують лише головне.",
+    "Можна використовувати скорочення й символи."
+   ],
+   "terms": [
+    {
+     "term": "note",
+     "def": "нотатка"
+    },
+    {
+     "term": "brief",
+     "def": "короткий"
+    }
+   ]
+  },
+  "31": {
+   "kind": "exercises",
+   "title": "Unit 1. Writing: Clustering and Listing",
+   "points": [
+    "Кластер показує зв’язки між ідеями, список — їхній порядок."
+   ],
+   "terms": [
+    {
+     "term": "clustering",
+     "def": "групування ідей навколо теми"
+    },
+    {
+     "term": "listing",
+     "def": "складання списку"
+    }
+   ]
+  },
+  "32": {
+   "kind": "text",
+   "title": "Unit 1. Writing: Summary",
+   "points": [
+    "Підсумок передає головну думку тексту своїми словами.",
+    "Власні оцінки та дрібні деталі до нього не вносять.",
+    "Спершу роблять нотатки, потім пишуть зв’язний текст."
+   ],
+   "terms": [
+    {
+     "term": "summary",
+     "def": "стислий виклад"
+    },
+    {
+     "term": "paraphrase",
+     "def": "переказ своїми словами"
+    }
+   ]
+  },
+  "33": {
+   "kind": "exercises",
+   "title": "Unit 1. Use Your Skills: Grading",
+   "points": [
+    "Оцінка показує рівень знань, але не всі здібності учня."
+   ],
+   "terms": [
+    {
+     "term": "failure",
+     "def": "невдача"
+    },
+    {
+     "term": "attitude",
+     "def": "ставлення"
+    }
+   ]
+  },
+  "34": {
+   "kind": "exercises",
+   "title": "Unit 1. Use Your Skills: Interview about an Exam",
+   "points": [
+    "Після do you think зберігається прямий порядок слів."
+   ],
+   "terms": [
+    {
+     "term": "certificate",
+     "def": "свідоцтво, сертифікат"
+    }
+   ]
+  },
+  "35": {
+   "kind": "text",
+   "title": "Unit 1. Use Your Skills: Giving a Presentation",
+   "points": [
+    "Спершу називають тему та план виступу.",
+    "Наприкінці підсумовують головне й запрошують ставити запитання.",
+    "Перехід між частинами позначають фразами-зв’язками."
+   ],
+   "terms": [
+    {
+     "term": "to outline",
+     "def": "окреслювати"
+    },
+    {
+     "term": "to interrupt",
+     "def": "перебивати"
+    }
+   ]
+  },
+  "36": {
+   "kind": "exercises",
+   "title": "Unit 1. Use Your Skills: Class Debate",
+   "points": [
+    "Дві команди захищають протилежні погляди, третя оцінює аргументи."
+   ],
+   "terms": [
+    {
+     "term": "controversial",
+     "def": "суперечливий"
+    }
+   ]
+  },
+  "37": {
+   "kind": "exercises",
+   "title": "Unit 1. Check Your English: Vocabulary and Grammar",
+   "points": [
+    "Pass an exam — скласти іспит, take an exam — складати його."
+   ]
+  },
+  "38": {
+   "kind": "exercises",
+   "title": "Unit 1. Check Your English: Memorising Words",
+   "points": [
+    "Слова запам’ятовують через малюнки, рухи, картки, самоперевірку."
+   ],
+   "terms": [
+    {
+     "term": "to memorise",
+     "def": "запам’ятовувати"
+    }
+   ]
+  },
+  "39": {
+   "kind": "text",
+   "title": "Unit 1. Check Your English: Learning Styles",
+   "points": [
+    "Одним допомагають схеми та кольори, іншим — слухання.",
+    "Декому зручно вчитися через рух і дотик.",
+    "Корисно поєднувати різні способи."
+   ],
+   "terms": [
+    {
+     "term": "visual learner",
+     "def": "людина, яка краще запам’ятовує побачене"
+    },
+    {
+     "term": "auditory learner",
+     "def": "людина, яка краще запам’ятовує почуте"
+    }
+   ]
+  },
+  "40": {
+   "kind": "exercises",
+   "title": "Unit 1. Check Your English: Self-Assessment",
+   "points": [
+    "Список I can… допомагає побачити, що вже вмієш."
+   ]
+  },
+  "41": {
+   "kind": "exercises",
+   "title": "Unit 2. Make Up Your Mind. Warm Up",
+   "points": [
+    "Тема розділу — вибір професії та пошук роботи."
+   ],
+   "terms": [
+    {
+     "term": "university degree",
+     "def": "вища освіта"
+    }
+   ]
+  },
+  "42": {
+   "kind": "exercises",
+   "title": "Unit 2. Reading: Fill That Gap",
+   "points": [
+    "Роботодавці цінують бажання вчитися й уміння працювати разом."
+   ],
+   "terms": [
+    {
+     "term": "gap year",
+     "def": "рік перерви між школою та університетом"
+    }
+   ]
+  },
+  "43": {
+   "kind": "text",
+   "title": "Unit 2. Reading: Fill That Gap (продовження)",
+   "points": [
+    "Під час подорожей і волонтерства набувають корисних навичок.",
+    "Серед них — спілкування, командна робота, лідерство.",
+    "Тому дедалі більше студентів беруть рік перерви."
+   ],
+   "terms": [
+    {
+     "term": "to get insight into",
+     "def": "краще зрозуміти щось"
+    },
+    {
+     "term": "teamwork",
+     "def": "робота в команді"
+    }
+   ]
+  },
+  "44": {
+   "kind": "text",
+   "title": "Unit 2. Reading: Fill That Gap (закінчення)",
+   "points": [
+    "Можна працювати в природоохоронному проєкті.",
+    "Можна знайти сезонну роботу за кордоном.",
+    "Такий рік дає друзів і життєвий досвід."
+   ],
+   "terms": [
+    {
+     "term": "endangered species",
+     "def": "види, що під загрозою зникнення"
+    },
+    {
+     "term": "coral reef",
+     "def": "кораловий риф"
+    }
+   ]
+  },
+  "45": {
+   "kind": "exercises",
+   "title": "Unit 2. Reading Comprehension: Gap Year",
+   "points": [
+    "Щоб відповісти правильно, шукають підтвердження в тексті."
+   ],
+   "terms": [
+    {
+     "term": "overseas",
+     "def": "за кордоном"
+    },
+    {
+     "term": "persistence",
+     "def": "наполегливість"
+    }
+   ]
+  },
+  "46": {
+   "kind": "exercises",
+   "title": "Unit 2. Types of Gap Year Activities",
+   "points": [
+    "Види діяльності: волонтерство, експедиції, робота, навчання."
+   ],
+   "terms": [
+    {
+     "term": "endurance",
+     "def": "витривалість"
+    }
+   ]
+  },
+  "47": {
+   "kind": "text",
+   "title": "Unit 2. Vocabulary: Work or Job, Possibility or Opportunity",
+   "points": [
+    "Work — праця загалом, слово незлічуване.",
+    "Job — конкретна посада, слово злічуване.",
+    "Opportunity — слушна нагода щось зробити."
+   ],
+   "terms": [
+    {
+     "term": "possibility",
+     "def": "імовірність чогось"
+    },
+    {
+     "term": "occasion",
+     "def": "подія, випадок"
+    }
+   ]
+  },
+  "48": {
+   "kind": "text",
+   "title": "Unit 2. Vocabulary: Career, Employer, Employee",
+   "points": [
+    "Employer дає роботу, employee її виконує.",
+    "Career — уся робота людини протягом років.",
+    "Суфікси допомагають утворювати назви людей та понять."
+   ],
+   "terms": [
+    {
+     "term": "employer",
+     "def": "роботодавець"
+    },
+    {
+     "term": "employee",
+     "def": "працівник"
+    }
+   ]
+  },
+  "49": {
+   "kind": "text",
+   "title": "Unit 2. Grammar: Direct and Reported Speech",
+   "points": [
+    "Пряма мова передає слова точно, її беруть у лапки.",
+    "Непряма мова переказує зміст.",
+    "Після said у минулому часі дієслово зсувають на час назад."
+   ],
+   "formulas": [
+    "“I am tired,” he said. → He said (that) he was tired."
+   ]
+  },
+  "50": {
+   "kind": "text",
+   "title": "Unit 2. Grammar: Say or Tell. Tense Changes",
+   "points": [
+    "Після tell називають слухача: He told me…",
+    "Після say слухача ставлять із to.",
+    "Present Simple стає Past Simple, Present Perfect — Past Perfect."
+   ],
+   "formulas": [
+    "“I have finished.” → She said she had finished."
+   ]
+  },
+  "51": {
+   "kind": "text",
+   "title": "Unit 2. Grammar: Changes in Pronouns",
+   "points": [
+    "Займенники змінюють відповідно до мовця: I → he, she.",
+    "This і that часто замінюють на it або the.",
+    "Our змінюють на their."
+   ],
+   "formulas": [
+    "“My bag is here,” she said. → She said her bag was there."
+   ]
+  },
+  "52": {
+   "kind": "text",
+   "title": "Unit 2. Grammar: Future-in-the-Past",
+   "points": [
+    "Цей час описує майбутнє з погляду минулого.",
+    "Will змінюється на would.",
+    "Вживають його після дієслів said, knew, hoped, thought."
+   ],
+   "formulas": [
+    "He said he would come."
+   ]
+  },
+  "53": {
+   "kind": "text",
+   "title": "Unit 2. Grammar: Time Expressions in Reported Speech",
+   "points": [
+    "Now змінюють на then, today — на that day.",
+    "Tomorrow стає the next day, yesterday — the day before.",
+    "Ago замінюють на before."
+   ],
+   "formulas": [
+    "“I saw him yesterday.” → She said she had seen him the day before."
+   ]
+  },
+  "54": {
+   "kind": "text",
+   "title": "Unit 2. Grammar: Reported Commands and Requests",
+   "points": [
+    "Наказ передають через tell + інфінітив.",
+    "Прохання передають через ask + інфінітив.",
+    "У запереченні перед to ставлять not."
+   ],
+   "formulas": [
+    "She told us to wait. He asked me not to be late."
+   ]
+  },
+  "55": {
+   "kind": "exercises",
+   "title": "Unit 2. Grammar Practice. Listening: Where to Study?",
+   "points": [
+    "Навчання за кордоном знайомить з іншою культурою."
+   ],
+   "terms": [
+    {
+     "term": "to order",
+     "def": "наказувати"
+    }
+   ]
+  },
+  "56": {
+   "kind": "exercises",
+   "title": "Unit 2. Listening: Studying Overseas",
+   "points": [
+    "Під час слухання записують лише ключові слова."
+   ],
+   "terms": [
+    {
+     "term": "publicly funded",
+     "def": "що фінансується державою"
+    }
+   ]
+  },
+  "57": {
+   "kind": "exercises",
+   "title": "Unit 2. Listening: English-Speaking Countries",
+   "points": [
+    "Різні країни відомі різними напрямами навчання."
+   ],
+   "terms": [
+    {
+     "term": "tuition fee",
+     "def": "плата за навчання"
+    }
+   ]
+  },
+  "58": {
+   "kind": "exercises",
+   "title": "Unit 2. Speaking: Choose Your Future Profession",
+   "points": [
+    "На вибір впливають здібності, родина, попит на професію."
+   ],
+   "terms": [
+    {
+     "term": "generation",
+     "def": "покоління"
+    }
+   ]
+  },
+  "59": {
+   "kind": "text",
+   "title": "Unit 2. Writing: Formal Letters",
+   "points": [
+    "Офіційний лист починають з ввічливого звертання.",
+    "Спершу пояснюють мету листа.",
+    "Далі розповідають про освіту, досвід і якості.",
+    "Скорочені форми не вживають."
+   ],
+   "terms": [
+    {
+     "term": "letter of application",
+     "def": "лист-заява на роботу чи навчання"
+    }
+   ]
+  },
+  "60": {
+   "kind": "exercises",
+   "title": "Unit 2. Writing: A Summer Job",
+   "points": [
+    "У заяві зазначають, де побачили оголошення."
+   ],
+   "terms": [
+    {
+     "term": "advertisement",
+     "def": "оголошення"
+    }
+   ]
+  },
+  "61": {
+   "kind": "text",
+   "title": "Unit 2. Writing: A Sample Letter of Application",
+   "points": [
+    "Абзаци ідуть за порядком: мета, досвід, якості, завершення.",
+    "Якщо ім’я адресата відоме, пишуть Yours sincerely.",
+    "Наприкінці висловлюють надію на відповідь."
+   ],
+   "terms": [
+    {
+     "term": "vacancy",
+     "def": "вільне місце роботи"
+    },
+    {
+     "term": "trainee",
+     "def": "стажер"
+    }
+   ]
+  },
+  "62": {
+   "kind": "exercises",
+   "title": "Unit 2. Writing Your Own Letter of Application",
+   "points": [
+    "Під підписом пишуть повне ім’я."
+   ],
+   "terms": [
+    {
+     "term": "energetic",
+     "def": "енергійний"
+    }
+   ]
+  },
+  "63": {
+   "kind": "exercises",
+   "title": "Unit 2. Use Your Skills: Direct Speech. Work and Job",
+   "points": [
+    "Ввічливе прохання починають зі слів Could you…?"
+   ]
+  },
+  "64": {
+   "kind": "exercises",
+   "title": "Unit 2. Use Your Skills: Starting a Business",
+   "points": [
+    "Службові слова добирають за змістом усього речення."
+   ]
+  },
+  "65": {
+   "kind": "exercises",
+   "title": "Unit 2. Use Your Skills: Role-Play about Jobs",
+   "points": [
+    "Служби зайнятості радять молоді, де шукати роботу."
+   ],
+   "terms": [
+    {
+     "term": "trade",
+     "def": "ремесло"
+    }
+   ]
+  },
+  "66": {
+   "kind": "exercises",
+   "title": "Unit 2. Use Your Skills: A Gap Year in Ukraine",
+   "points": [
+    "У презентації розповідають про можливості волонтерства та подорожей."
+   ]
+  },
+  "67": {
+   "kind": "exercises",
+   "title": "Unit 2. Check Your English: Reported Statements",
+   "points": [
+    "У непрямій мові змінюють час, займенники й слова часу."
+   ]
+  },
+  "68": {
+   "kind": "exercises",
+   "title": "Unit 2. Check Your English: A College Tour",
+   "points": [
+    "Перед слуханням корисно передбачити, якого слова бракує."
+   ]
+  },
+  "69": {
+   "kind": "text",
+   "title": "Unit 2. Check Your English: Getting a Job in Europe",
+   "points": [
+    "Роботу шукають через школу, служби зайнятості, газети, інтернет.",
+    "Консультанти допомагають обрати напрям.",
+    "Навчальні програми дають потрібні навички."
+   ],
+   "terms": [
+    {
+     "term": "training scheme",
+     "def": "програма навчання"
+    }
+   ]
+  },
+  "70": {
+   "kind": "exercises",
+   "title": "Unit 2. Check Your English: Self-Assessment",
+   "points": [
+    "Перелік умінь показує, що варто повторити."
+   ]
+  },
+  "71": {
+   "kind": "exercises",
+   "title": "Unit 3. Family Relationship. Warm Up",
+   "points": [
+    "Тема розділу — стосунки в родині."
+   ],
+   "terms": [
+    {
+     "term": "easy-going",
+     "def": "невимогливий, легкий у спілкуванні"
+    },
+    {
+     "term": "to make up",
+     "def": "помиритися"
+    }
+   ]
+  },
+  "72": {
+   "kind": "exercises",
+   "title": "Unit 3. Reading: Teen Terror",
+   "points": [
+    "Конфлікти між підлітками та батьками трапляються часто."
+   ],
+   "terms": [
+    {
+     "term": "to be grounded",
+     "def": "бути покараним забороною виходити з дому"
+    },
+    {
+     "term": "to obey",
+     "def": "слухатися"
+    }
+   ]
+  },
+  "73": {
+   "kind": "exercises",
+   "title": "Unit 3. Reading: Teen Terror (продовження)",
+   "points": [
+    "Причини сварок: пізні прогулянки, гроші, одяг, безлад."
+   ],
+   "terms": [
+    {
+     "term": "to patch things up",
+     "def": "залагодити сварку"
+    }
+   ]
+  },
+  "74": {
+   "kind": "text",
+   "title": "Unit 3. Reading: Teen Terror (продовження)",
+   "points": [
+    "Батько має власне уявлення про життя доньки.",
+    "Він хоче, щоб його слухали, але сам слухає мало.",
+    "Повага до особистості допомагає уникнути сварок."
+   ],
+   "terms": [
+    {
+     "term": "row",
+     "def": "гучна сварка"
+    },
+    {
+     "term": "individuality",
+     "def": "індивідуальність"
+    }
+   ]
+  },
+  "75": {
+   "kind": "text",
+   "title": "Unit 3. Reading: Teen Terror (закінчення)",
+   "points": [
+    "Сварка в родині переросла в застосування сили.",
+    "Така поведінка неприпустима й має наслідки.",
+    "Конфлікт краще розв’язувати спокійною розмовою."
+   ],
+   "terms": [
+    {
+     "term": "to blame",
+     "def": "звинувачувати"
+    },
+    {
+     "term": "to grab",
+     "def": "хапати"
+    }
+   ]
+  },
+  "76": {
+   "kind": "exercises",
+   "title": "Unit 3. Discussion: Conflict between Parents and Adolescents",
+   "points": [
+    "Щоб порозумітися, обидві сторони мають слухати одна одну."
+   ],
+   "terms": [
+    {
+     "term": "adolescent",
+     "def": "підліток"
+    }
+   ]
+  },
+  "77": {
+   "kind": "text",
+   "title": "Unit 3. Vocabulary: Personality Adjectives",
+   "points": [
+    "Одні прикметники звучать схвально, інші — критично.",
+    "Tactful — тактовний, tactless — нетактовний.",
+    "Суфікс -less часто означає відсутність якості."
+   ],
+   "terms": [
+    {
+     "term": "fussy",
+     "def": "метушливий, вибагливий"
+    },
+    {
+     "term": "mature",
+     "def": "зрілий"
+    }
+   ]
+  },
+  "78": {
+   "kind": "text",
+   "title": "Unit 3. Grammar: Conditional III",
+   "points": [
+    "Третій тип описує уявне минуле, яке вже не змінити.",
+    "Після if ставлять Past Perfect.",
+    "У головній частині — would have + третя форма."
+   ],
+   "formulas": [
+    "If I had known, I would have helped you."
+   ]
+  },
+  "79": {
+   "kind": "exercises",
+   "title": "Unit 3. Grammar Practice: Conditional III",
+   "points": [
+    "Замість would have можливі could have і might have."
+   ],
+   "terms": [
+    {
+     "term": "to defeat",
+     "def": "перемагати"
+    }
+   ]
+  },
+  "80": {
+   "kind": "exercises",
+   "title": "Unit 3. Grammar Practice: Conditionals",
+   "points": [
+    "Тип умови визначають за часом і реальністю дії."
+   ],
+   "terms": [
+    {
+     "term": "to realise",
+     "def": "усвідомлювати"
+    }
+   ]
+  },
+  "81": {
+   "kind": "exercises",
+   "title": "Unit 3. Listening: Parents and Teenagers",
+   "points": [
+    "Ставлення батьків може бути схвальним або критичним."
+   ],
+   "terms": [
+    {
+     "term": "attitude",
+     "def": "ставлення"
+    }
+   ]
+  },
+  "82": {
+   "kind": "exercises",
+   "title": "Unit 3. Listening: A New Approach",
+   "points": [
+    "Підлітки не завжди дратують батьків навмисно."
+   ],
+   "terms": [
+    {
+     "term": "intentionally",
+     "def": "навмисно"
+    }
+   ]
+  },
+  "83": {
+   "kind": "exercises",
+   "title": "Unit 3. Speaking: How to Be Good Parents",
+   "points": [
+    "Лад у родині залежить від усіх її членів."
+   ],
+   "terms": [
+    {
+     "term": "utterly",
+     "def": "цілком, абсолютно"
+    }
+   ]
+  },
+  "84": {
+   "kind": "exercises",
+   "title": "Unit 3. Speaking: What Annoys Teenagers",
+   "points": [
+    "Про те, що дратує, краще говорити спокійно й тактовно."
+   ],
+   "terms": [
+    {
+     "term": "sense of rhythm",
+     "def": "відчуття ритму"
+    }
+   ]
+  },
+  "85": {
+   "kind": "text",
+   "title": "Unit 3. Writing: A Letter to the Editor",
+   "points": [
+    "Такий лист висловлює думку про суспільну проблему.",
+    "У вступі називають причину листа та позицію.",
+    "Далі подають причини, наслідки, пропозиції.",
+    "Наприкінці підсумовують думку."
+   ],
+   "terms": [
+    {
+     "term": "editor",
+     "def": "редактор"
+    }
+   ]
+  },
+  "86": {
+   "kind": "text",
+   "title": "Unit 3. Writing: A Sample Letter to the Editor",
+   "points": [
+    "Автор листа — фахівець із психології підлітків.",
+    "Думку підтверджують фактами й цифрами.",
+    "Проблеми молоді пов’язані із життям родини та школи."
+   ],
+   "terms": [
+    {
+     "term": "to confront",
+     "def": "поставати перед"
+    },
+    {
+     "term": "to drop out of school",
+     "def": "покинути школу"
+    }
+   ]
+  },
+  "87": {
+   "kind": "exercises",
+   "title": "Unit 3. Writing: Planning the Letter",
+   "points": [
+    "Кожен абзац має одну головну думку."
+   ],
+   "terms": [
+    {
+     "term": "rhetorical question",
+     "def": "риторичне запитання"
+    }
+   ]
+  },
+  "88": {
+   "kind": "exercises",
+   "title": "Unit 3. Use Your Skills: Conflicts",
+   "points": [
+    "Сварки часто виникають через непорозуміння й нетерпимість."
+   ],
+   "terms": [
+    {
+     "term": "argument",
+     "def": "суперечка"
+    },
+    {
+     "term": "violence",
+     "def": "насильство"
+    }
+   ]
+  },
+  "89": {
+   "kind": "exercises",
+   "title": "Unit 3. Use Your Skills: Conditionals",
+   "points": [
+    "У реченнях з if спершу визначають тип умови."
+   ],
+   "terms": [
+    {
+     "term": "cellar",
+     "def": "підвал"
+    }
+   ]
+  },
+  "90": {
+   "kind": "exercises",
+   "title": "Unit 3. Use Your Skills: Family Charter",
+   "points": [
+    "Родинні правила ділять обов’язки порівну за віком і силами."
+   ],
+   "terms": [
+    {
+     "term": "equal",
+     "def": "рівний"
+    }
+   ]
+  },
+  "91": {
+   "kind": "exercises",
+   "title": "Unit 3. Use Your Skills: Generation Gap in Ukraine",
+   "points": [
+    "Для виступу думки впорядковують у розділи."
+   ],
+   "terms": [
+    {
+     "term": "generation gap",
+     "def": "розрив між поколіннями"
+    }
+   ]
+  },
+  "92": {
+   "kind": "exercises",
+   "title": "Unit 3. Check Your English: Vocabulary and Conditionals",
+   "points": [
+    "Слово простіше впізнати за його означенням."
+   ],
+   "terms": [
+    {
+     "term": "to interfere",
+     "def": "втручатися"
+    },
+    {
+     "term": "to prevent",
+     "def": "запобігати"
+    }
+   ]
+  },
+  "93": {
+   "kind": "exercises",
+   "title": "Unit 3. Check Your English: Listening and Reading",
+   "points": [
+    "Заголовок має передавати головну думку абзацу."
+   ],
+   "terms": [
+    {
+     "term": "announcement",
+     "def": "оголошення"
+    }
+   ]
+  },
+  "94": {
+   "kind": "exercises",
+   "title": "Unit 3. Check Your English: Parents and Children",
+   "points": [
+    "Іноді автор пише про виховання жартівливо."
+   ],
+   "terms": [
+    {
+     "term": "tolerant",
+     "def": "терпимий"
+    }
+   ]
+  },
+  "95": {
+   "kind": "exercises",
+   "title": "Unit 4. Eating Out. Warm Up",
+   "points": [
+    "Тема розділу — їжа та заклади харчування."
+   ],
+   "terms": [
+    {
+     "term": "to eat out",
+     "def": "їсти поза домом"
+    }
+   ]
+  },
+  "96": {
+   "kind": "exercises",
+   "title": "Unit 4. Reading: Food Words",
+   "points": [
+    "Course — страва, яку подають у певній черговості."
+   ],
+   "terms": [
+    {
+     "term": "main course",
+     "def": "головна страва"
+    }
+   ]
+  },
+  "97": {
+   "kind": "text",
+   "title": "Unit 4. Reading: Eating Out in Ukraine",
+   "points": [
+    "Ресторанна справа в Києві швидко розвивається.",
+    "Багато закладів працюють допізна.",
+    "Відвідувачам пропонують страви на різні смаки."
+   ],
+   "terms": [
+    {
+     "term": "cuisine",
+     "def": "кухня (страви країни)"
+    },
+    {
+     "term": "rapidly",
+     "def": "швидко"
+    }
+   ]
+  },
+  "98": {
+   "kind": "text",
+   "title": "Unit 4. Reading: Ukrainian Dishes",
+   "points": [
+    "Борщ часто їдять із пампушками та сметаною.",
+    "Куліш готують із пшона.",
+    "Печеню подають у глиняному горщику."
+   ],
+   "terms": [
+    {
+     "term": "millet",
+     "def": "просо, пшоно"
+    },
+    {
+     "term": "stewed",
+     "def": "тушкований"
+    }
+   ]
+  },
+  "99": {
+   "kind": "exercises",
+   "title": "Unit 4. Menus from Different Places",
+   "points": [
+    "За меню можна здогадатися, що це за заклад."
+   ],
+   "terms": [
+    {
+     "term": "to order",
+     "def": "замовляти"
+    }
+   ]
+  },
+  "100": {
+   "kind": "text",
+   "title": "Unit 4. Vocabulary: Food, Dish or Meal",
+   "points": [
+    "Food — їжа загалом.",
+    "Dish — страва, приготована певним способом.",
+    "Meal — прийом їжі: сніданок, обід, вечеря."
+   ],
+   "terms": [
+    {
+     "term": "vegetarian dish",
+     "def": "вегетаріанська страва"
+    }
+   ]
+  },
+  "101": {
+   "kind": "text",
+   "title": "Unit 4. Grammar: Reported Orders and Questions",
+   "points": [
+    "У непрямих запитаннях порядок слів прямий.",
+    "Загальне запитання вводять словами if або whether.",
+    "Спеціальне запитання починають питальним словом."
+   ],
+   "formulas": [
+    "“Where do you live?” → He asked me where I lived."
+   ]
+  },
+  "102": {
+   "kind": "exercises",
+   "title": "Unit 4. Grammar Practice: Reported Speech",
+   "points": [
+    "Після asked if ставлять підмет, а потім присудок."
+   ]
+  },
+  "103": {
+   "kind": "exercises",
+   "title": "Unit 4. Grammar Practice: Reporting Dialogues",
+   "points": [
+    "Переказуючи діалог, вживають різні дієслова: explained, asked, agreed."
+   ],
+   "terms": [
+    {
+     "term": "to be short of time",
+     "def": "мати мало часу"
+    }
+   ]
+  },
+  "104": {
+   "kind": "exercises",
+   "title": "Unit 4. Listening: A Visit to a Restaurant",
+   "points": [
+    "Ресторан оцінюють за стравами, обслуговуванням і ціною."
+   ],
+   "terms": [
+    {
+     "term": "value for money",
+     "def": "відповідність якості ціні"
+    }
+   ]
+  },
+  "105": {
+   "kind": "exercises",
+   "title": "Unit 4. Listening: The Food Critic",
+   "points": [
+    "Офіціант ставить різні запитання до та під час їжі."
+   ],
+   "terms": [
+    {
+     "term": "critic",
+     "def": "критик"
+    }
+   ]
+  },
+  "106": {
+   "kind": "exercises",
+   "title": "Unit 4. Speaking: Order Your Meal",
+   "points": [
+    "У закладі самообслуговування страви беруть самі."
+   ],
+   "terms": [
+    {
+     "term": "self-service",
+     "def": "самообслуговування"
+    },
+    {
+     "term": "beforehand",
+     "def": "заздалегідь"
+    }
+   ]
+  },
+  "107": {
+   "kind": "exercises",
+   "title": "Unit 4. Speaking: A Dialogue in a Restaurant",
+   "points": [
+    "Ввічливе замовлення починають зі слів I’d like…"
+   ],
+   "terms": [
+    {
+     "term": "chef",
+     "def": "шеф-кухар"
+    }
+   ]
+  },
+  "108": {
+   "kind": "text",
+   "title": "Unit 4. Writing: Reports",
+   "points": [
+    "Звіт — офіційний текст про місце, подію чи план.",
+    "Його пишуть у відповідь на запит.",
+    "Стиль стриманий, без розмовних слів."
+   ],
+   "terms": [
+    {
+     "term": "report",
+     "def": "звіт"
+    },
+    {
+     "term": "proposal",
+     "def": "пропозиція"
+    }
+   ]
+  },
+  "109": {
+   "kind": "text",
+   "title": "Unit 4. Writing: The Structure of a Report",
+   "points": [
+    "На початку вказують адресата, автора, тему й дату.",
+    "У вступі пояснюють мету звіту.",
+    "Основну частину ділять підзаголовками.",
+    "Наприкінці дають висновок або пораду."
+   ],
+   "terms": [
+    {
+     "term": "subheading",
+     "def": "підзаголовок"
+    }
+   ]
+  },
+  "110": {
+   "kind": "exercises",
+   "title": "Unit 4. Writing: Report on a Language School",
+   "points": [
+    "Переваги й недоліки зручно спершу записати в таблицю."
+   ],
+   "terms": [
+    {
+     "term": "accommodation",
+     "def": "житло, проживання"
+    }
+   ]
+  },
+  "111": {
+   "kind": "exercises",
+   "title": "Unit 4. Writing: Healthy Food at School",
+   "points": [
+    "Звіт про проблему завершують пропозиціями."
+   ],
+   "terms": [
+    {
+     "term": "junk food",
+     "def": "шкідлива їжа"
+    },
+    {
+     "term": "campaign",
+     "def": "кампанія"
+    }
+   ]
+  },
+  "112": {
+   "kind": "exercises",
+   "title": "Unit 4. Use Your Skills: What to Eat in Paris",
+   "points": [
+    "Способи приготування: baked, fried, grilled, steamed."
+   ],
+   "terms": [
+    {
+     "term": "poached",
+     "def": "зварений без шкаралупи (про яйце)"
+    }
+   ]
+  },
+  "113": {
+   "kind": "exercises",
+   "title": "Unit 4. Use Your Skills: Reporting Verbs",
+   "points": [
+    "Непряму мову передають і дієслова threaten, advise, refuse."
+   ],
+   "terms": [
+    {
+     "term": "to threaten",
+     "def": "погрожувати"
+    }
+   ]
+  },
+  "114": {
+   "kind": "exercises",
+   "title": "Unit 4. Use Your Skills: Unusual Food",
+   "points": [
+    "У різних народів різні уявлення про звичну їжу."
+   ],
+   "terms": [
+    {
+     "term": "to starve",
+     "def": "голодувати"
+    }
+   ]
+  },
+  "115": {
+   "kind": "exercises",
+   "title": "Unit 4. Check Your English: Vocabulary and Grammar",
+   "points": [
+    "У непрямому запитанні допоміжне дієслово do не вживають."
+   ]
+  },
+  "116": {
+   "kind": "exercises",
+   "title": "Unit 4. Check Your English: Ordering Food",
+   "points": [
+    "Starter — закуска перед головною стравою."
+   ],
+   "terms": [
+    {
+     "term": "request",
+     "def": "прохання"
+    }
+   ]
+  },
+  "117": {
+   "kind": "exercises",
+   "title": "Unit 4. Check Your English: A Japanese Restaurant",
+   "points": [
+    "Опис закладу містить ціни, години та особливості кухні."
+   ],
+   "terms": [
+    {
+     "term": "per head",
+     "def": "на особу"
+    }
+   ]
+  },
+  "118": {
+   "kind": "exercises",
+   "title": "Unit 4. Check Your English: Self-Assessment",
+   "points": [
+    "Відповідь у тесті має збігатися зі змістом тексту."
+   ]
+  },
+  "119": {
+   "kind": "exercises",
+   "title": "Unit 5. Inventions and Lifestyles. Warm Up",
+   "points": [
+    "Тема розділу — наука, винаходи та спосіб життя."
+   ],
+   "terms": [
+    {
+     "term": "invention",
+     "def": "винахід"
+    }
+   ]
+  },
+  "120": {
+   "kind": "exercises",
+   "title": "Unit 5. Reading: Needs and Wants",
+   "points": [
+    "Need — те, без чого не прожити; want — те, чого лише хочеться."
+   ],
+   "terms": [
+    {
+     "term": "consumer",
+     "def": "споживач"
+    }
+   ]
+  },
+  "121": {
+   "kind": "text",
+   "title": "Unit 5. Reading: Mobile Phones",
+   "points": [
+    "Мобільними телефонами користуються в усьому світі.",
+    "У різних мовах вони мають різні назви.",
+    "Телефон давно слугує не лише для розмов."
+   ],
+   "terms": [
+    {
+     "term": "love affair with",
+     "def": "захоплення чимось"
+    },
+    {
+     "term": "worldwide",
+     "def": "у всьому світі"
+    }
+   ]
+  },
+  "122": {
+   "kind": "exercises",
+   "title": "Unit 5. Reading: Words for You",
+   "points": [
+    "Слово average означає і «середній», і «звичайний»."
+   ],
+   "terms": [
+    {
+     "term": "to enable",
+     "def": "давати змогу"
+    },
+    {
+     "term": "sophisticated",
+     "def": "складний, досконалий"
+    },
+    {
+     "term": "digital",
+     "def": "цифровий"
+    }
+   ]
+  },
+  "123": {
+   "kind": "exercises",
+   "title": "Unit 5. Reading: Computer Addiction",
+   "points": [
+    "Надмірне захоплення комп’ютером шкодить живому спілкуванню."
+   ],
+   "terms": [
+    {
+     "term": "to realize",
+     "def": "усвідомити"
+    },
+    {
+     "term": "not to have a clue",
+     "def": "не мати уявлення"
+    }
+   ]
+  },
+  "124": {
+   "kind": "exercises",
+   "title": "Unit 5. Vocabulary: Sciences",
+   "points": [
+    "Назви багатьох наук закінчуються на -logy, -ics, -nomy."
+   ],
+   "terms": [
+    {
+     "term": "social sciences",
+     "def": "суспільні науки"
+    }
+   ]
+  },
+  "125": {
+   "kind": "exercises",
+   "title": "Unit 5. Vocabulary: Types of Inventions",
+   "points": [
+    "Наука про хімічну природу зір — astrochemistry."
+   ],
+   "terms": [
+    {
+     "term": "astronautics",
+     "def": "космонавтика"
+    }
+   ]
+  },
+  "126": {
+   "kind": "text",
+   "title": "Unit 5. Vocabulary: Internet. Grammar: Adverb Clauses of Time",
+   "points": [
+    "Підрядні речення часу вводять when, until, till, after, before, as soon as.",
+    "Після цих слів майбутній час не вживають.",
+    "Замість нього ставлять Present Simple або Present Perfect."
+   ],
+   "terms": [
+    {
+     "term": "attachment",
+     "def": "вкладений файл"
+    },
+    {
+     "term": "database",
+     "def": "база даних"
+    }
+   ],
+   "formulas": [
+    "I will call you when I arrive."
+   ]
+  },
+  "127": {
+   "kind": "text",
+   "title": "Unit 5. Grammar: Punctuation and Tenses in Time Clauses",
+   "points": [
+    "Якщо підрядна частина перша, після неї ставлять кому.",
+    "Якщо вона друга, кома не потрібна.",
+    "Until означає «доки не»."
+   ],
+   "formulas": [
+    "When he arrived, he called me. He called me when he arrived."
+   ]
+  },
+  "128": {
+   "kind": "exercises",
+   "title": "Unit 5. Grammar Practice: Time Clauses",
+   "points": [
+    "В одному реченні will ставлять лише в головну частину."
+   ],
+   "terms": [
+    {
+     "term": "password",
+     "def": "пароль"
+    }
+   ]
+  },
+  "129": {
+   "kind": "exercises",
+   "title": "Unit 5. Listening: New Technology",
+   "points": [
+    "Слова теми: website, password, online, download."
+   ],
+   "terms": [
+    {
+     "term": "to download",
+     "def": "завантажувати"
+    }
+   ]
+  },
+  "130": {
+   "kind": "exercises",
+   "title": "Unit 5. Listening: Mobile Phones and Teenagers",
+   "points": [
+    "Телефон дає зв’язок, але може викликати залежність."
+   ],
+   "terms": [
+    {
+     "term": "to be addicted to",
+     "def": "бути залежним від"
+    },
+    {
+     "term": "advantage",
+     "def": "перевага"
+    }
+   ]
+  },
+  "131": {
+   "kind": "exercises",
+   "title": "Unit 5. Listening: Phrases about Technology",
+   "points": [
+    "Частина матеріалів в інтернеті може бути шкідливою для дітей."
+   ],
+   "terms": [
+    {
+     "term": "to top up",
+     "def": "поповнити рахунок"
+    },
+    {
+     "term": "to facilitate",
+     "def": "полегшувати"
+    }
+   ]
+  },
+  "132": {
+   "kind": "exercises",
+   "title": "Unit 5. Speaking: Top Inventions",
+   "points": [
+    "Вибір пояснюють тим, як винахід змінив життя людей."
+   ],
+   "terms": [
+    {
+     "term": "light bulb",
+     "def": "лампочка"
+    },
+    {
+     "term": "lawn-mower",
+     "def": "газонокосарка"
+    }
+   ]
+  },
+  "133": {
+   "kind": "exercises",
+   "title": "Unit 5. Speaking: Useless Inventions",
+   "points": [
+    "Префікс water- з proof означає «водонепроникний»."
+   ],
+   "terms": [
+    {
+     "term": "useless",
+     "def": "непотрібний"
+    },
+    {
+     "term": "waterproof",
+     "def": "водонепроникний"
+    }
+   ]
+  },
+  "134": {
+   "kind": "exercises",
+   "title": "Unit 5. Speaking: The Internet in My Life",
+   "points": [
+    "Інтернет служить для навчання, роботи, новин і розваг."
+   ],
+   "terms": [
+    {
+     "term": "to keep in touch",
+     "def": "підтримувати зв’язок"
+    }
+   ]
+  },
+  "135": {
+   "kind": "text",
+   "title": "Unit 5. Writing: An Article",
+   "points": [
+    "Статтю пишуть, щоб повідомити щось або висловити думку.",
+    "Заголовок має зацікавити читача.",
+    "Основну частину ділять на абзаци за темами.",
+    "Стиль залежить від того, для кого пишуть."
+   ],
+   "terms": [
+    {
+     "term": "article",
+     "def": "стаття"
+    },
+    {
+     "term": "leaflet",
+     "def": "листівка, буклет"
+    }
+   ]
+  },
+  "136": {
+   "kind": "exercises",
+   "title": "Unit 5. Writing: Young People and Technology",
+   "points": [
+    "У статті показують добрі та погані сторони техніки."
+   ],
+   "terms": [
+    {
+     "term": "gadget",
+     "def": "пристрій"
+    }
+   ]
+  },
+  "137": {
+   "kind": "exercises",
+   "title": "Unit 5. Use Your Skills: Tenses",
+   "points": [
+    "Після until і when про майбутнє ставлять теперішній час."
+   ],
+   "terms": [
+    {
+     "term": "pay cheque",
+     "def": "зарплатний чек"
+    }
+   ]
+  },
+  "138": {
+   "kind": "exercises",
+   "title": "Unit 5. Use Your Skills: Messages on the Screen",
+   "points": [
+    "Повідомлення пристроїв короткі й офіційні."
+   ],
+   "terms": [
+    {
+     "term": "insufficient",
+     "def": "недостатній"
+    }
+   ]
+  },
+  "139": {
+   "kind": "text",
+   "title": "Unit 5. Use Your Skills: Talking about Pros and Cons",
+   "points": [
+    "Переваги вводять фразою One positive aspect of… is…",
+    "Недоліки — фразами On the other hand, As for the disadvantages.",
+    "Думку починають зі слів In my view або I believe."
+   ],
+   "terms": [
+    {
+     "term": "benefit",
+     "def": "користь"
+    },
+    {
+     "term": "disadvantage",
+     "def": "недолік"
+    }
+   ]
+  },
+  "140": {
+   "kind": "exercises",
+   "title": "Unit 5. Check Your English: Computer Words",
+   "points": [
+    "Upload — вивантажити в мережу, download — завантажити собі."
+   ],
+   "terms": [
+    {
+     "term": "to surf the net",
+     "def": "переглядати сайти"
+    },
+    {
+     "term": "to encode",
+     "def": "кодувати"
+    }
+   ]
+  },
+  "141": {
+   "kind": "exercises",
+   "title": "Unit 5. Check Your English: Electricity",
+   "points": [
+    "Електрику людина отримує з різних джерел енергії."
+   ],
+   "terms": [
+    {
+     "term": "portable",
+     "def": "переносний"
+    }
+   ]
+  },
+  "142": {
+   "kind": "exercises",
+   "title": "Unit 5. Check Your English: Digital Cameras",
+   "points": [
+    "Цифрову світлину одразу зберігають у пам’яті камери."
+   ],
+   "terms": [
+    {
+     "term": "memory",
+     "def": "пам’ять"
+    }
+   ]
+  },
+  "143": {
+   "kind": "exercises",
+   "title": "Unit 5. Check Your English: Cameras and Phones",
+   "points": [
+    "Виробники камер мусять зважати на розвиток телефонів."
+   ],
+   "terms": [
+    {
+     "term": "manufacturer",
+     "def": "виробник"
+    },
+    {
+     "term": "to keep up with",
+     "def": "не відставати від"
+    }
+   ]
+  },
+  "144": {
+   "kind": "exercises",
+   "title": "Unit 5. Check Your English: Self-Assessment",
+   "points": [
+    "Не вказуй майбутній час після when та until."
+   ]
+  },
+  "145": {
+   "kind": "exercises",
+   "title": "Unit 6. Nature and the Environment. Warm Up",
+   "points": [
+    "Тема розділу — природа та її охорона."
+   ],
+   "terms": [
+    {
+     "term": "eco-friendly",
+     "def": "безпечний для довкілля"
+    }
+   ]
+  },
+  "146": {
+   "kind": "exercises",
+   "title": "Unit 6. Reading: Natural Wonders of Ukraine",
+   "points": [
+    "Національний парк зберігає дику природу для нащадків."
+   ],
+   "terms": [
+    {
+     "term": "conservation",
+     "def": "збереження"
+    },
+    {
+     "term": "posterity",
+     "def": "нащадки"
+    }
+   ]
+  },
+  "147": {
+   "kind": "text",
+   "title": "Unit 6. Reading: Steppe and Dzharylhach",
+   "points": [
+    "В Україні збереглися ділянки незайманого степу.",
+    "Острів Джарилгач лежить у Чорному морі.",
+    "Там живе багато диких тварин."
+   ],
+   "terms": [
+    {
+     "term": "virgin",
+     "def": "незайманий"
+    },
+    {
+     "term": "strait",
+     "def": "протока"
+    },
+    {
+     "term": "to teem with",
+     "def": "кишіти"
+    }
+   ]
+  },
+  "148": {
+   "kind": "text",
+   "title": "Unit 6. Reading: Shatsk Lakes",
+   "points": [
+    "Озерний край розташований між Прип’яттю та Західним Бугом.",
+    "Тут зупиняються перелітні птахи.",
+    "Птахи знаходять корм і місце для гніздування."
+   ],
+   "terms": [
+    {
+     "term": "migrating birds",
+     "def": "перелітні птахи"
+    },
+    {
+     "term": "reproduction",
+     "def": "розмноження"
+    }
+   ]
+  },
+  "149": {
+   "kind": "text",
+   "title": "Unit 6. Reading: A Mountain National Park",
+   "points": [
+    "Гірські луки вкриті багатьма видами рослин.",
+    "У парку є джерела мінеральної води.",
+    "Тут відпочивають і поліпшують здоров’я."
+   ],
+   "terms": [
+    {
+     "term": "meadow",
+     "def": "лука"
+    },
+    {
+     "term": "recreational",
+     "def": "пов’язаний з відпочинком"
+    }
+   ]
+  },
+  "150": {
+   "kind": "text",
+   "title": "Unit 6. Vocabulary: Prevent, Avoid, Protect",
+   "points": [
+    "Prevent — не дати чомусь статися.",
+    "Avoid — триматися подалі від чогось.",
+    "Protect — берегти від шкоди."
+   ],
+   "formulas": [
+    "prevent someone from doing something"
+   ]
+  },
+  "151": {
+   "kind": "exercises",
+   "title": "Unit 6. Vocabulary: Environmental Terms",
+   "points": [
+    "Озоновий шар захищає Землю від шкідливого випромінювання Сонця."
+   ],
+   "terms": [
+    {
+     "term": "ozone layer",
+     "def": "озоновий шар"
+    },
+    {
+     "term": "global warming",
+     "def": "глобальне потепління"
+    },
+    {
+     "term": "rainforest",
+     "def": "вологий тропічний ліс"
+    }
+   ]
+  },
+  "152": {
+   "kind": "text",
+   "title": "Unit 6. Grammar: Relative Pronouns. Defining Clauses",
+   "points": [
+    "Who вживають про людей, which — про речі, that — про обох.",
+    "Whose показує належність, where — місце, when — час.",
+    "Обмежувальне речення потрібне, щоб зрозуміти, про кого чи що мова.",
+    "Коми в ньому не ставлять."
+   ],
+   "formulas": [
+    "The man who called you is my uncle."
+   ]
+  },
+  "153": {
+   "kind": "text",
+   "title": "Unit 6. Grammar: Non-Defining Relative Clauses",
+   "points": [
+    "Таке речення лише додає відомості.",
+    "Його виділяють комами.",
+    "That у ньому не вживають."
+   ],
+   "formulas": [
+    "Kyiv, which is the capital of Ukraine, is very green."
+   ]
+  },
+  "154": {
+   "kind": "exercises",
+   "title": "Unit 6. Grammar Practice: Relative Pronouns",
+   "points": [
+    "Що вибрати, підказує слово перед займенником: людина, річ, місце."
+   ],
+   "terms": [
+    {
+     "term": "habitat",
+     "def": "середовище існування"
+    }
+   ]
+  },
+  "155": {
+   "kind": "exercises",
+   "title": "Unit 6. Grammar Practice: Combining Sentences",
+   "points": [
+    "Два речення об’єднують через where, when, who, which."
+   ],
+   "terms": [
+    {
+     "term": "deforestation",
+     "def": "вирубування лісів"
+    }
+   ]
+  },
+  "156": {
+   "kind": "exercises",
+   "title": "Unit 6. Listening: Environmental Problems",
+   "points": [
+    "Явища природи часто пов’язані як причина й наслідок."
+   ],
+   "terms": [
+    {
+     "term": "to face risks",
+     "def": "наражатися на небезпеку"
+    }
+   ]
+  },
+  "157": {
+   "kind": "text",
+   "title": "Unit 6. Listening: Acid Rain",
+   "points": [
+    "Кислотні гази розчиняються у воді хмар.",
+    "Кислотний дощ шкодить рослинам і забруднює річки.",
+    "Він руйнує кам’яні споруди."
+   ],
+   "terms": [
+    {
+     "term": "acid rain",
+     "def": "кислотний дощ"
+    },
+    {
+     "term": "to dissolve",
+     "def": "розчинятися"
+    }
+   ]
+  },
+  "158": {
+   "kind": "text",
+   "title": "Unit 6. Speaking: The Greenhouse Effect",
+   "points": [
+    "Деякі гази затримують тепло біля Землі.",
+    "Серед них вуглекислий газ і метан.",
+    "Через це планета нагрівається."
+   ],
+   "terms": [
+    {
+     "term": "greenhouse effect",
+     "def": "парниковий ефект"
+    },
+    {
+     "term": "carbon dioxide",
+     "def": "вуглекислий газ"
+    }
+   ]
+  },
+  "159": {
+   "kind": "exercises",
+   "title": "Unit 6. Speaking: Dialogues about Ecology",
+   "points": [
+    "Дерева дають тінь і прихисток тваринам."
+   ],
+   "terms": [
+    {
+     "term": "wildlife",
+     "def": "дика природа"
+    },
+    {
+     "term": "shade",
+     "def": "тінь"
+    }
+   ]
+  },
+  "160": {
+   "kind": "exercises",
+   "title": "Unit 6. Speaking: Energy and Saving the Planet",
+   "points": [
+    "Енергію можна отримувати з вітру та сонця."
+   ],
+   "terms": [
+    {
+     "term": "wind power",
+     "def": "енергія вітру"
+    }
+   ]
+  },
+  "161": {
+   "kind": "text",
+   "title": "Unit 6. Writing: Opinion Essay",
+   "points": [
+    "У вступі чітко називають тему та свою думку.",
+    "Кожну причину підтверджують прикладом.",
+    "Подають і протилежний погляд.",
+    "У висновку повторюють думку іншими словами."
+   ],
+   "terms": [
+    {
+     "term": "opinion essay",
+     "def": "твір-роздум із власною думкою"
+    }
+   ]
+  },
+  "162": {
+   "kind": "exercises",
+   "title": "Unit 6. Writing: Planning an Essay",
+   "points": [
+    "Один абзац — одна причина."
+   ],
+   "terms": [
+    {
+     "term": "consequence",
+     "def": "наслідок"
+    }
+   ]
+  },
+  "163": {
+   "kind": "exercises",
+   "title": "Unit 6. Writing: Linking Words",
+   "points": [
+    "Consequently показує наслідок, despite — протиставлення."
+   ],
+   "terms": [
+    {
+     "term": "thesis statement",
+     "def": "речення з головною думкою"
+    }
+   ]
+  },
+  "164": {
+   "kind": "exercises",
+   "title": "Unit 6. Use Your Skills: Relative Pronouns",
+   "points": [
+    "Якщо йдеться про належність, пишуть whose."
+   ]
+  },
+  "165": {
+   "kind": "exercises",
+   "title": "Unit 6. Use Your Skills: Rainforest Campaign",
+   "points": [
+    "Ліси вирубують, зокрема, під пасовища."
+   ],
+   "terms": [
+    {
+     "term": "cattle",
+     "def": "велика рогата худоба"
+    }
+   ]
+  },
+  "166": {
+   "kind": "exercises",
+   "title": "Unit 6. Use Your Skills: An Environmental Leaflet",
+   "points": [
+    "У листівці коротко пояснюють проблему й закликають до дії."
+   ],
+   "terms": [
+    {
+     "term": "community",
+     "def": "громада"
+    }
+   ]
+  },
+  "167": {
+   "kind": "exercises",
+   "title": "Unit 6. Check Your English: Vocabulary",
+   "points": [
+    "Багато понять екології — це стійкі словосполучення."
+   ],
+   "terms": [
+    {
+     "term": "sustainable development",
+     "def": "сталий розвиток"
+    },
+    {
+     "term": "irreparable damage",
+     "def": "непоправна шкода"
+    }
+   ]
+  },
+  "168": {
+   "kind": "exercises",
+   "title": "Unit 6. Check Your English: Grammar",
+   "points": [
+    "Після коми в додатковому реченні беруть who або which, а не that."
+   ]
+  },
+  "169": {
+   "kind": "text",
+   "title": "Unit 6. Check Your English: What’s Happening to Our Environment?",
+   "points": [
+    "Спосіб життя людей шкодить довкіллю.",
+    "Серед проблем — забруднення, відходи, зміна клімату.",
+    "Кожен може зменшити шкоду щоденними діями."
+   ],
+   "terms": [
+    {
+     "term": "damaging effect",
+     "def": "шкідливий вплив"
+    }
+   ]
+  },
+  "170": {
+   "kind": "text",
+   "title": "Unit 6. Check Your English: Food Chain and Climate",
+   "points": [
+    "Знищення комах залишає без корму інших тварин.",
+    "В Арктиці тане лід.",
+    "Через це деяким тваринам важче вижити."
+   ],
+   "terms": [
+    {
+     "term": "food chain",
+     "def": "ланцюг живлення"
+    },
+    {
+     "term": "to threaten",
+     "def": "загрожувати"
+    }
+   ]
+  },
+  "171": {
+   "kind": "exercises",
+   "title": "Unit 7. Speaking about Art. Warm Up",
+   "points": [
+    "Тема розділу — кіно, театр, живопис."
+   ],
+   "terms": [
+    {
+     "term": "cozy",
+     "def": "затишний"
+    }
+   ]
+  },
+  "172": {
+   "kind": "exercises",
+   "title": "Unit 7. Reading: The Picture",
+   "points": [
+    "Уривок розповідає про те, як героїня сприймає мистецтво."
+   ],
+   "terms": [
+    {
+     "term": "trend",
+     "def": "напрям"
+    }
+   ]
+  },
+  "173": {
+   "kind": "text",
+   "title": "Unit 7. Reading: The Picture (продовження)",
+   "points": [
+    "Дівчина з захватом розглядає альбом із живописом.",
+    "Її вражають картини Вістлера та Ель Греко.",
+    "Мистецтво відкриває їй новий світ."
+   ],
+   "terms": [
+    {
+     "term": "portrait",
+     "def": "портрет"
+    },
+    {
+     "term": "to gasp",
+     "def": "ахнути від подиву"
+    }
+   ]
+  },
+  "174": {
+   "kind": "text",
+   "title": "Unit 7. Reading: The Picture (закінчення)",
+   "points": [
+    "Героїня помічає, як важливо розташування форм на полотні.",
+    "Ті самі деталі в іншому порядку справили б інше враження.",
+    "Таке відчуття важко передати словами."
+   ],
+   "terms": [
+    {
+     "term": "canvas",
+     "def": "полотно"
+    },
+    {
+     "term": "arrangement",
+     "def": "розташування"
+    }
+   ]
+  },
+  "175": {
+   "kind": "exercises",
+   "title": "Unit 7. Reading Comprehension: The Picture",
+   "points": [
+    "Жанр картини визначають за тим, що на ній зображено."
+   ],
+   "terms": [
+    {
+     "term": "genre painting",
+     "def": "побутовий жанр"
+    }
+   ]
+  },
+  "176": {
+   "kind": "exercises",
+   "title": "Unit 7. Words for You: Feelings and Actions",
+   "points": [
+    "Те саме слово може мати пряме й переносне значення."
+   ],
+   "terms": [
+    {
+     "term": "delight",
+     "def": "захват"
+    },
+    {
+     "term": "significant",
+     "def": "важливий"
+    }
+   ]
+  },
+  "177": {
+   "kind": "text",
+   "title": "Unit 7. Vocabulary: Art, Work of Art, Paintings",
+   "points": [
+    "Art — мистецтво загалом.",
+    "Work of art — окремий мистецький твір.",
+    "Painting — картина фарбами, drawing — малюнок."
+   ],
+   "terms": [
+    {
+     "term": "sculpture",
+     "def": "скульптура"
+    }
+   ]
+  },
+  "178": {
+   "kind": "exercises",
+   "title": "Unit 7. Vocabulary: Ballet, Musical, Mime",
+   "points": [
+    "Mime — вистава без слів, самими рухами."
+   ],
+   "terms": [
+    {
+     "term": "audience",
+     "def": "глядачі, публіка"
+    },
+    {
+     "term": "entertainment",
+     "def": "розвага"
+    }
+   ]
+  },
+  "179": {
+   "kind": "exercises",
+   "title": "Unit 7. Vocabulary: Cinema Words",
+   "points": [
+    "The film is set in… — дія фільму відбувається в…"
+   ],
+   "terms": [
+    {
+     "term": "subtitles",
+     "def": "субтитри"
+    },
+    {
+     "term": "script",
+     "def": "сценарій"
+    }
+   ]
+  },
+  "180": {
+   "kind": "text",
+   "title": "Unit 7. Grammar: The Participle",
+   "points": [
+    "Present Participle має закінчення -ing і називає одночасну дію.",
+    "Past Participle — третя форма дієслова, часто з пасивним значенням.",
+    "Perfect Participle показує дію, що сталася раніше."
+   ],
+   "formulas": [
+    "a sleeping child; a broken window; having read the book"
+   ]
+  },
+  "181": {
+   "kind": "text",
+   "title": "Unit 7. Grammar: Participles in a Picture Description",
+   "points": [
+    "Дієприкметники роблять опис картини живішим.",
+    "На пейзажі передано тишу перед бурею.",
+    "Коней і собаку зображено поруч, вони шукають захисту."
+   ],
+   "terms": [
+    {
+     "term": "gust of wind",
+     "def": "порив вітру"
+    },
+    {
+     "term": "to huddle",
+     "def": "тулитися"
+    }
+   ]
+  },
+  "182": {
+   "kind": "exercises",
+   "title": "Unit 7. Grammar Practice: Participles",
+   "points": [
+    "After he had received the letter можна замінити на Having received the letter."
+   ]
+  },
+  "183": {
+   "kind": "exercises",
+   "title": "Unit 7. Listening: Films. Words for You",
+   "points": [
+    "Must-see movie — фільм, який варто подивитися."
+   ],
+   "terms": [
+    {
+     "term": "striking",
+     "def": "вражаючий"
+    },
+    {
+     "term": "recognition",
+     "def": "визнання"
+    }
+   ]
+  },
+  "184": {
+   "kind": "exercises",
+   "title": "Unit 7. Listening: A Film Critic",
+   "points": [
+    "Думку мовця видають схвальні чи критичні слова."
+   ],
+   "terms": [
+    {
+     "term": "maid",
+     "def": "служниця"
+    }
+   ]
+  },
+  "185": {
+   "kind": "exercises",
+   "title": "Unit 7. Listening: Describing Pictures",
+   "points": [
+    "It makes me think of… — це нагадує мені про…"
+   ],
+   "terms": [
+    {
+     "term": "abstract",
+     "def": "абстрактний"
+    }
+   ]
+  },
+  "186": {
+   "kind": "exercises",
+   "title": "Unit 7. Listening: Comments on Paintings",
+   "points": [
+    "Картини викликають різні почуття: спокій, тепло, тривогу."
+   ],
+   "terms": [
+    {
+     "term": "disturbing",
+     "def": "тривожний"
+    },
+    {
+     "term": "peaceful",
+     "def": "спокійний"
+    }
+   ]
+  },
+  "187": {
+   "kind": "exercises",
+   "title": "Unit 7. Speaking: Theatre Advertisements",
+   "points": [
+    "В афіші вказують режисера, художника, композитора, акторів."
+   ],
+   "terms": [
+    {
+     "term": "cast",
+     "def": "акторський склад"
+    },
+    {
+     "term": "setting",
+     "def": "декорації"
+    }
+   ]
+  },
+  "188": {
+   "kind": "exercises",
+   "title": "Unit 7. Speaking: Theatre Advertisements (закінчення)",
+   "points": [
+    "Мюзикл поєднує спів, танець і драму."
+   ],
+   "terms": [
+    {
+     "term": "to stage",
+     "def": "ставити на сцені"
+    }
+   ]
+  },
+  "189": {
+   "kind": "exercises",
+   "title": "Unit 7. Speaking: Ukrainian Painters",
+   "points": [
+    "Жанри: портрет, пейзаж, натюрморт."
+   ],
+   "terms": [
+    {
+     "term": "still-life",
+     "def": "натюрморт"
+    },
+    {
+     "term": "landscape",
+     "def": "пейзаж"
+    }
+   ]
+  },
+  "190": {
+   "kind": "text",
+   "title": "Unit 7. Speaking: How to Describe a Painting",
+   "points": [
+    "Спершу називають, що зображено.",
+    "Далі описують композицію та кольори.",
+    "Потім звертають увагу на деталі.",
+    "Наприкінці висловлюють враження."
+   ],
+   "terms": [
+    {
+     "term": "composition",
+     "def": "композиція"
+    },
+    {
+     "term": "to depict",
+     "def": "зображати"
+    }
+   ]
+  },
+  "191": {
+   "kind": "text",
+   "title": "Unit 7. Speaking about Art. Writing: A Review",
+   "points": [
+    "Мистецтво збагачує внутрішній світ людини.",
+    "Воно підтримує в важкі часи.",
+    "Відгук описує твір та оцінює його."
+   ],
+   "terms": [
+    {
+     "term": "outlook",
+     "def": "світогляд"
+    },
+    {
+     "term": "review",
+     "def": "відгук, рецензія"
+    }
+   ]
+  },
+  "192": {
+   "kind": "exercises",
+   "title": "Unit 7. Writing: Parts of a Review",
+   "points": [
+    "Відгук має вступ, опис сюжету з оцінкою та пораду."
+   ],
+   "terms": [
+    {
+     "term": "plot",
+     "def": "сюжет"
+    }
+   ]
+  },
+  "193": {
+   "kind": "exercises",
+   "title": "Unit 7. Writing: Useful Phrases for Reviews",
+   "points": [
+    "Оцінку підсилюють прикметники: fascinating, spectacular."
+   ],
+   "terms": [
+    {
+     "term": "background",
+     "def": "загальні відомості"
+    }
+   ]
+  },
+  "194": {
+   "kind": "text",
+   "title": "Unit 7. Use Your Skills: Trends in Painting",
+   "points": [
+    "Романтики довіряли почуттям більше, ніж розрахунку.",
+    "Імпресіоністи передавали світло й мить.",
+    "Кубісти зображали предмети геометричними формами.",
+    "Сюрреалісти малювали образи, схожі на сни."
+   ],
+   "terms": [
+    {
+     "term": "emotion",
+     "def": "почуття"
+    },
+    {
+     "term": "shape",
+     "def": "форма"
+    }
+   ]
+  },
+  "195": {
+   "kind": "exercises",
+   "title": "Unit 7. Use Your Skills: Participles in a Story",
+   "points": [
+    "Після while вживають дієприкметник на -ing."
+   ],
+   "terms": [
+    {
+     "term": "to whisper",
+     "def": "шепотіти"
+    },
+    {
+     "term": "to crawl",
+     "def": "повзти"
+    }
+   ]
+  },
+  "196": {
+   "kind": "exercises",
+   "title": "Unit 7. Use Your Skills: An Email about a Film",
+   "points": [
+    "У листі до друга вживають розмовний стиль."
+   ],
+   "terms": [
+    {
+     "term": "potion",
+     "def": "зілля"
+    },
+    {
+     "term": "ogre",
+     "def": "велетень-людожер"
+    }
+   ]
+  },
+  "197": {
+   "kind": "exercises",
+   "title": "Unit 7. Use Your Skills: An Email about a Film (закінчення)",
+   "points": [
+    "Відгук згадує сюжет, анімацію, режисера та гумор."
+   ],
+   "terms": [
+    {
+     "term": "brilliant",
+     "def": "блискучий"
+    }
+   ]
+  },
+  "198": {
+   "kind": "exercises",
+   "title": "Unit 7. Use Your Skills: I Am a Film Critic",
+   "points": [
+    "Спочатку називають фільм, жанр і режисера."
+   ],
+   "terms": [
+    {
+     "term": "duration",
+     "def": "тривалість"
+    }
+   ]
+  },
+  "199": {
+   "kind": "exercises",
+   "title": "Unit 7. Use Your Skills: Discussing Options",
+   "points": [
+    "У розмові важливо пояснювати вибір і питати думку співрозмовника."
+   ],
+   "terms": [
+    {
+     "term": "to take into account",
+     "def": "враховувати"
+    }
+   ]
+  },
+  "200": {
+   "kind": "exercises",
+   "title": "Unit 7. Check Your English: Film Vocabulary",
+   "points": [
+    "Science fiction thriller — науково-фантастичний трилер."
+   ],
+   "terms": [
+    {
+     "term": "storyline",
+     "def": "сюжетна лінія"
+    }
+   ]
+  },
+  "201": {
+   "kind": "exercises",
+   "title": "Unit 7. Check Your English: Participles",
+   "points": [
+    "Картина, намальована митцем, — a picture painted by an artist."
+   ]
+  },
+  "202": {
+   "kind": "exercises",
+   "title": "Unit 7. Check Your English: Self-Assessment",
+   "points": [
+    "Описуючи картину, поєднують факти та враження."
+   ],
+   "terms": [
+    {
+     "term": "breathtaking",
+     "def": "що перехоплює подих"
+    }
+   ]
+  },
+  "203": {
+   "kind": "exercises",
+   "title": "Unit 8. Youth in Mind. Warm Up",
+   "points": [
+    "Тема розділу — молодь, громадська активність та почуття."
+   ],
+   "terms": [
+    {
+     "term": "to face a problem",
+     "def": "стикатися з проблемою"
+    }
+   ]
+  },
+  "204": {
+   "kind": "text",
+   "title": "Unit 8. Reading: Being a Good Citizen",
+   "points": [
+    "Молодь бере участь у громадських проєктах.",
+    "Така робота розвиває самостійність і відповідальність.",
+    "Допомога громаді приносить користь і самим волонтерам."
+   ],
+   "terms": [
+    {
+     "term": "citizenship",
+     "def": "громадянство, громадянська позиція"
+    }
+   ]
+  },
+  "205": {
+   "kind": "text",
+   "title": "Unit 8. Reading: Being a Good Citizen (закінчення)",
+   "points": [
+    "Одна людина відповідає на дзвінки підлітків, яким потрібна підтримка.",
+    "Інші доглядають довкілля чи рятують тварин.",
+    "Дехто став волонтером, бо раніше сам отримав допомогу."
+   ],
+   "terms": [
+    {
+     "term": "help line",
+     "def": "лінія довіри"
+    },
+    {
+     "term": "volunteer",
+     "def": "волонтер"
+    }
+   ]
+  },
+  "206": {
+   "kind": "exercises",
+   "title": "Unit 8. Reading Comprehension: Citizenship Projects",
+   "points": [
+    "Кожну відповідь підтверджують словами з тексту."
+   ],
+   "terms": [
+    {
+     "term": "to raise money",
+     "def": "збирати кошти"
+    }
+   ]
+  },
+  "207": {
+   "kind": "exercises",
+   "title": "Unit 8. Words for You: Volunteering",
+   "points": [
+    "Значення слова можна зрозуміти з контексту."
+   ],
+   "terms": [
+    {
+     "term": "to benefit",
+     "def": "отримувати користь"
+    },
+    {
+     "term": "exhausting",
+     "def": "виснажливий"
+    },
+    {
+     "term": "to dump",
+     "def": "викидати"
+    }
+   ]
+  },
+  "208": {
+   "kind": "text",
+   "title": "Unit 8. Vocabulary: Words with Self-",
+   "points": [
+    "Self- означає «сам, себе».",
+    "Self-confident — упевнений у собі.",
+    "Self-interested — той, хто думає лише про власну вигоду."
+   ],
+   "terms": [
+    {
+     "term": "selfish",
+     "def": "егоїстичний"
+    },
+    {
+     "term": "self-disciplined",
+     "def": "дисциплінований"
+    },
+    {
+     "term": "self-educated",
+     "def": "той, хто навчився сам"
+    }
+   ]
+  },
+  "209": {
+   "kind": "exercises",
+   "title": "Unit 8. Vocabulary: More Words with Self-",
+   "points": [
+    "Self-pity — жалість до себе, self-made — той, хто всього досяг сам."
+   ],
+   "terms": [
+    {
+     "term": "self-sacrifice",
+     "def": "самопожертва"
+    }
+   ]
+  },
+  "210": {
+   "kind": "text",
+   "title": "Unit 8. Grammar: The Infinitive",
+   "points": [
+    "Інфінітив — початкова форма дієслова.",
+    "Він буває з часткою to та без неї.",
+    "Є також перфектний, тривалий і пасивний інфінітив.",
+    "Він може пояснювати іменник: a book to read."
+   ],
+   "formulas": [
+    "to write — to be writing — to have written — to be written"
+   ]
+  },
+  "211": {
+   "kind": "text",
+   "title": "Unit 8. Grammar: Infinitive or Gerund",
+   "points": [
+    "Після make і let ставлять інфінітив без to.",
+    "Після afford, manage, seem, promise — інфінітив із to.",
+    "Після avoid, enjoy, finish, keep — форму на -ing."
+   ],
+   "formulas": [
+    "They made us wait. He avoided answering."
+   ]
+  },
+  "212": {
+   "kind": "exercises",
+   "title": "Unit 8. Grammar Practice: Infinitive or Gerund",
+   "points": [
+    "Forget to do — забути зробити, forget doing — забути, що робив."
+   ],
+   "terms": [
+    {
+     "term": "to look forward to",
+     "def": "чекати з нетерпінням"
+    }
+   ]
+  },
+  "213": {
+   "kind": "exercises",
+   "title": "Unit 8. Listening: Dealing with Emotions",
+   "points": [
+    "Почуття варто розуміти й називати словами."
+   ],
+   "terms": [
+    {
+     "term": "vulnerable",
+     "def": "вразливий"
+    },
+    {
+     "term": "to gain control",
+     "def": "опанувати"
+    }
+   ]
+  },
+  "214": {
+   "kind": "exercises",
+   "title": "Unit 8. Listening: A Song about Worries",
+   "points": [
+    "Головна думка пісні — не перейматися через дрібниці."
+   ],
+   "terms": [
+    {
+     "term": "to frown",
+     "def": "насупитися"
+    }
+   ]
+  },
+  "215": {
+   "kind": "exercises",
+   "title": "Unit 8. Speaking: Problems That Worry Teenagers",
+   "points": [
+    "Про складну проблему варто розповісти дорослому, якому довіряєш."
+   ],
+   "terms": [
+    {
+     "term": "bullying",
+     "def": "цькування"
+    },
+    {
+     "term": "abuse",
+     "def": "насильство, образа"
+    }
+   ]
+  },
+  "216": {
+   "kind": "exercises",
+   "title": "Unit 8. Speaking: Young People and Life Challenges",
+   "points": [
+    "Батьки залишаються важливими людьми й у дорослішанні."
+   ],
+   "terms": [
+    {
+     "term": "to neglect",
+     "def": "нехтувати"
+    },
+    {
+     "term": "spare time",
+     "def": "вільний час"
+    }
+   ]
+  },
+  "217": {
+   "kind": "text",
+   "title": "Unit 8. Writing: Essays Suggesting Solutions",
+   "points": [
+    "У вступі називають проблему та її причини.",
+    "Кожен наступний абзац містить одне рішення та його наслідок.",
+    "У висновку підсумовують думку."
+   ],
+   "terms": [
+    {
+     "term": "solution",
+     "def": "розв’язання"
+    },
+    {
+     "term": "to anticipate",
+     "def": "передбачати"
+    }
+   ]
+  },
+  "218": {
+   "kind": "exercises",
+   "title": "Unit 8. Writing: Problems and Solutions",
+   "points": [
+    "Спочатку складають таблицю: причина, рішення, наслідок."
+   ],
+   "terms": [
+    {
+     "term": "role model",
+     "def": "приклад для наслідування"
+    },
+    {
+     "term": "to be aware of",
+     "def": "усвідомлювати"
+    }
+   ]
+  },
+  "219": {
+   "kind": "text",
+   "title": "Unit 8. Use Your Skills: Emotional Maturity",
+   "points": [
+    "Доросла людина вчиться керувати гнівом і тривогою.",
+    "Дитячі вибухи емоцій з часом минають.",
+    "Іменники й прикметники утворюють за допомогою суфіксів."
+   ],
+   "terms": [
+    {
+     "term": "maturity",
+     "def": "зрілість"
+    }
+   ],
+   "formulas": [
+    "emotion → emotional; success → successful"
+   ]
+  },
+  "220": {
+   "kind": "exercises",
+   "title": "Unit 8. Use Your Skills: Infinitive or -ing Form",
+   "points": [
+    "Форму дієслова визначає слово, що стоїть перед ним."
+   ]
+  },
+  "221": {
+   "kind": "exercises",
+   "title": "Unit 8. Use Your Skills: Helping a Friend",
+   "points": [
+    "Друга в біді не варто залишати без підтримки."
+   ],
+   "terms": [
+    {
+     "term": "reputation",
+     "def": "репутація"
+    }
+   ]
+  },
+  "222": {
+   "kind": "exercises",
+   "title": "Unit 8. Use Your Skills: Discussing Suggestions",
+   "points": [
+    "Пропонують словами Why don’t we…?, How about…?"
+   ],
+   "terms": [
+    {
+     "term": "suggestion",
+     "def": "пропозиція"
+    }
+   ]
+  },
+  "223": {
+   "kind": "exercises",
+   "title": "Unit 8. Check Your English: Emotions",
+   "points": [
+    "Сильні почуття можуть заважати ясно мислити."
+   ],
+   "terms": [
+    {
+     "term": "to survive",
+     "def": "виживати"
+    },
+    {
+     "term": "contented",
+     "def": "задоволений"
+    }
+   ]
+  },
+  "224": {
+   "kind": "exercises",
+   "title": "Unit 8. Check Your English: Pupils at Work",
+   "points": [
+    "Мова в записі — про підробіток школярів."
+   ],
+   "terms": [
+    {
+     "term": "school official",
+     "def": "працівник відділу освіти"
+    }
+   ]
+  },
+  "225": {
+   "kind": "text",
+   "title": "Unit 8. Check Your English: Emotional Intelligence",
+   "points": [
+    "Він починається з розуміння власних почуттів.",
+    "Далі вчаться керувати настроєм.",
+    "Важливо помічати почуття інших.",
+    "Фізична активність допомагає зняти напругу."
+   ],
+   "terms": [
+    {
+     "term": "emotional intelligence",
+     "def": "емоційний інтелект"
+    },
+    {
+     "term": "self-awareness",
+     "def": "самоусвідомлення"
+    }
+   ]
+  },
+  "226": {
+   "kind": "text",
+   "title": "Unit 8. Check Your English: Controlling Emotions",
+   "points": [
+    "Якщо щось лякає, варто діяти, щоб поліпшити ситуацію.",
+    "Перед іспитом допомагає підготовка.",
+    "Навички спілкування можна тренувати."
+   ],
+   "terms": [
+    {
+     "term": "to be afraid of",
+     "def": "боятися"
+    }
+   ]
+  },
+  "227": {
+   "kind": "exercises",
+   "title": "Unit 9. People and Society. Warm Up",
+   "points": [
+    "Тема розділу — суспільство, політика, міжнародні організації."
+   ],
+   "terms": [
+    {
+     "term": "government",
+     "def": "уряд"
+    }
+   ]
+  },
+  "228": {
+   "kind": "text",
+   "title": "Unit 9. Reading: Ukraine: from Past to Future",
+   "points": [
+    "У 1991 році українці обрали незалежність.",
+    "Україна — одна зі співзасновниць ООН.",
+    "Вона є членом Ради Європи та інших організацій."
+   ],
+   "terms": [
+    {
+     "term": "the OSCE",
+     "def": "ОБСЄ, Організація з безпеки і співробітництва в Європі"
+    },
+    {
+     "term": "Revolution of Dignity",
+     "def": "Революція Гідності"
+    }
+   ]
+  },
+  "229": {
+   "kind": "text",
+   "title": "Unit 9. Reading: Ukraine: from Past to Future (закінчення)",
+   "points": [
+    "Важливе завдання — захист країни від агресії.",
+    "Основа демократії — верховенство права й відкритість.",
+    "Кожен має не лише права, а й відповідальність за свою країну."
+   ],
+   "terms": [
+    {
+     "term": "the WTO",
+     "def": "СОТ, Світова організація торгівлі"
+    },
+    {
+     "term": "national security",
+     "def": "національна безпека"
+    }
+   ]
+  },
+  "230": {
+   "kind": "text",
+   "title": "Unit 9. Reading: Brexit. Words for You",
+   "points": [
+    "Велика Британія провела референдум про вихід з ЄС.",
+    "Він відбувся 23 червня 2016 року.",
+    "Більшість учасників проголосувала за вихід."
+   ],
+   "terms": [
+    {
+     "term": "to reform",
+     "def": "реформувати"
+    },
+    {
+     "term": "member state",
+     "def": "держава-член"
+    }
+   ]
+  },
+  "231": {
+   "kind": "text",
+   "title": "Unit 9. Reading: Brexit (закінчення)",
+   "points": [
+    "Участь у голосуванні була високою.",
+    "Англія та Уельс підтримали вихід.",
+    "Шотландія та Північна Ірландія хотіли залишитися.",
+    "Після референдуму прем’єр-міністр пішов у відставку."
+   ],
+   "terms": [
+    {
+     "term": "turnout",
+     "def": "явка виборців"
+    },
+    {
+     "term": "majority",
+     "def": "більшість"
+    }
+   ]
+  },
+  "232": {
+   "kind": "text",
+   "title": "Unit 9. Vocabulary: Political Words",
+   "points": [
+    "Brexit — скорочення від British exit.",
+    "На референдумі громадяни голосують з одного питання.",
+    "To remain означає «залишатися», to leave — «виходити»."
+   ],
+   "terms": [
+    {
+     "term": "referendum",
+     "def": "референдум"
+    },
+    {
+     "term": "citizen",
+     "def": "громадянин"
+    }
+   ]
+  },
+  "233": {
+   "kind": "exercises",
+   "title": "Unit 9. Vocabulary: Definitions",
+   "points": [
+    "Visa дає право в’їхати до країни, work permit — працювати в ній."
+   ],
+   "terms": [
+    {
+     "term": "to resign",
+     "def": "піти у відставку"
+    },
+    {
+     "term": "restriction",
+     "def": "обмеження"
+    },
+    {
+     "term": "counterpart",
+     "def": "колега на такій самій посаді"
+    }
+   ]
+  },
+  "234": {
+   "kind": "exercises",
+   "title": "Unit 9. Grammar: Non-Finite Forms of the Verb",
+   "points": [
+    "Безособові форми: інфінітив, герундій, дієприкметник."
+   ],
+   "formulas": [
+    "to read; reading; read"
+   ]
+  },
+  "235": {
+   "kind": "exercises",
+   "title": "Unit 9. Listening: The Council of Europe",
+   "points": [
+    "Рада Європи захищає права людини та демократію."
+   ],
+   "terms": [
+    {
+     "term": "human rights",
+     "def": "права людини"
+    },
+    {
+     "term": "legal",
+     "def": "юридичний, законний"
+    }
+   ]
+  },
+  "236": {
+   "kind": "exercises",
+   "title": "Unit 9. Listening: “Imagine” by John Lennon",
+   "points": [
+    "Пісня Джона Леннона мріє про світ без воєн."
+   ]
+  },
+  "237": {
+   "kind": "exercises",
+   "title": "Unit 9. Speaking: Active Social Life Position",
+   "points": [
+    "Молодь може змінювати життя громади власною участю."
+   ],
+   "terms": [
+    {
+     "term": "to approve",
+     "def": "схвалювати"
+    },
+    {
+     "term": "to disapprove",
+     "def": "не схвалювати"
+    }
+   ]
+  },
+  "238": {
+   "kind": "text",
+   "title": "Unit 9. Speaking: Criteria for Joining the EU",
+   "points": [
+    "Критерії вступу визначили в Копенгагені 1993 року.",
+    "Країна повинна мати стабільну демократію й верховенство права.",
+    "Потрібно також захищати права людини та меншин."
+   ],
+   "terms": [
+    {
+     "term": "rule of law",
+     "def": "верховенство права"
+    },
+    {
+     "term": "applicant country",
+     "def": "країна, що подала заявку"
+    }
+   ]
+  },
+  "239": {
+   "kind": "text",
+   "title": "Unit 9. Writing: The Structure of an Article",
+   "points": [
+    "Короткий заголовок називає тему й привертає увагу.",
+    "Вступ чітко вказує, про що стаття.",
+    "Основна частина розвиває тему в кількох абзацах.",
+    "Висновок підсумовує сказане."
+   ],
+   "terms": [
+    {
+     "term": "headline",
+     "def": "заголовок"
+    }
+   ]
+  },
+  "240": {
+   "kind": "exercises",
+   "title": "Unit 9. Writing: News Headlines",
+   "points": [
+    "У заголовках новин часто пропускають артиклі та допоміжні дієслова."
+   ],
+   "terms": [
+    {
+     "term": "suburb",
+     "def": "передмістя"
+    }
+   ]
+  },
+  "241": {
+   "kind": "text",
+   "title": "Unit 9. Use Your Skills: Modern Ukraine",
+   "points": [
+    "Україна лежить на перехресті Європи та Азії.",
+    "У ній живуть люди різних народів і культур.",
+    "Кожна спільнота зберігає свої традиції."
+   ],
+   "terms": [
+    {
+     "term": "crossroads",
+     "def": "перехрестя"
+    },
+    {
+     "term": "birthrate",
+     "def": "рівень народжуваності"
+    }
+   ]
+  },
+  "242": {
+   "kind": "exercises",
+   "title": "Unit 9. Use Your Skills: Gerund, Participle, Infinitive",
+   "points": [
+    "Після let ставлять інфінітив без to, після to be used to — герундій."
+   ]
+  },
+  "243": {
+   "kind": "exercises",
+   "title": "Unit 9. Use Your Skills: Interview with a Politician",
+   "points": [
+    "Відповідь в інтерв’ю має стосуватися поставленого запитання."
+   ],
+   "terms": [
+    {
+     "term": "opposition",
+     "def": "опозиція"
+    }
+   ]
+  },
+  "244": {
+   "kind": "exercises",
+   "title": "Unit 9. Use Your Skills: Interview with a Politician (закінчення)",
+   "points": [
+    "Виборці чекають від політиків чесності."
+   ],
+   "terms": [
+    {
+     "term": "dishonest",
+     "def": "нечесний"
+    },
+    {
+     "term": "corrupt",
+     "def": "корумпований"
+    }
+   ]
+  },
+  "245": {
+   "kind": "text",
+   "title": "Unit 9. Use Your Skills: International Relations",
+   "points": [
+    "Держави співпрацюють заради тривалого миру.",
+    "Для цього проводять зустрічі, конференції, переговори.",
+    "Права людини однакові для всіх."
+   ],
+   "terms": [
+    {
+     "term": "negotiations",
+     "def": "переговори"
+    },
+    {
+     "term": "to cooperate",
+     "def": "співпрацювати"
+    }
+   ]
+  },
+  "246": {
+   "kind": "text",
+   "title": "Unit 9. Use Your Skills: Providing a Seminar",
+   "points": [
+    "На початку називають тему та пояснюють вибір.",
+    "Далі коротко подають план.",
+    "Текст не читають з аркуша, а користуються нотатками."
+   ],
+   "terms": [
+    {
+     "term": "human rights violation",
+     "def": "порушення прав людини"
+    }
+   ]
+  },
+  "247": {
+   "kind": "exercises",
+   "title": "Unit 9. Check Your English: Post-Brexit Britain",
+   "points": [
+    "Після let ставлять інфінітив без to."
+   ]
+  },
+  "248": {
+   "kind": "exercises",
+   "title": "Unit 9. Check Your English: Listening",
+   "points": [
+    "Used to + інфінітив — минула звичка."
+   ],
+   "terms": [
+    {
+     "term": "segregation",
+     "def": "відокремлення людей за расою"
+    }
+   ]
+  },
+  "249": {
+   "kind": "exercises",
+   "title": "Unit 9. Check Your English: Foreign Policy of Ukraine",
+   "points": [
+    "Україна розвиває відносини із сусідніми державами."
+   ],
+   "terms": [
+    {
+     "term": "foreign policy",
+     "def": "зовнішня політика"
+    }
+   ]
+  },
+  "250": {
+   "kind": "exercises",
+   "title": "Unit 9. Check Your English: Self-Assessment",
+   "points": [
+    "Наприкінці курсу корисно повторити всі списки I can…."
+   ]
+  },
+  "251": {
+   "kind": "index",
+   "title": "Vocabulary: A–C",
+   "points": []
+  },
+  "252": {
+   "kind": "index",
+   "title": "Vocabulary: C–F",
+   "points": []
+  },
+  "253": {
+   "kind": "index",
+   "title": "Vocabulary: F–M",
+   "points": []
+  },
+  "254": {
+   "kind": "index",
+   "title": "Vocabulary: M–R",
+   "points": []
+  },
+  "255": {
+   "kind": "index",
+   "title": "Vocabulary: R–Y",
+   "points": []
+  },
+  "256": {
+   "kind": "intro",
+   "title": "Вихідні дані",
+   "points": []
+  }
+ }
+}
